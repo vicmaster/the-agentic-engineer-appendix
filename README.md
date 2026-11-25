@@ -4,6 +4,12 @@ This is the dated half of *The Agentic Engineer*. The book's body holds durable 
 
 The two halves live on different cadences. The body changes slowly because principles change slowly. The appendix changes whenever the field moves underneath it.
 
+## Get the book
+
+- **Amazon:** [paperback](https://www.amazon.com/dp/1809316561) or [Kindle](https://www.amazon.com/dp/B0HSBGSYX7)
+- **Packt:** [ebook](https://www.packtpub.com/en-us/product/the-agentic-engineer-9781809316554)
+- **Leanpub:** [PDF and EPUB](https://leanpub.com/theagenticengineer), with free updates
+
 ## Structure
 
 - **A-models** — frontier model landscape: which models exist, default budgets, capabilities, limitations, current pricing context.
@@ -27,7 +33,7 @@ Every `::: aside` "as of writing" callout in the body is a pointer into this app
 
 ## Status
 
-This is a living document, last reviewed 2026-07-31, shipped alongside the book's first public release. The `war-stories/` collection is complete — 40 incident writeups across 8 projects. The **A-models**, **B-sdks**, **C-recipes**, and **D-glossary** sections are seeded from the manuscript's dated `::: aside` callouts and deepen over time; that's the point of splitting them from the body, so they update on their own cadence as models, SDKs, and harnesses move underneath. Every entry carries a `Last reviewed` date so you can tell at a glance how current it is.
+This is a living document, last reviewed 2026-11-10. The `war-stories/` collection is complete — 40 incident writeups across 8 projects. The **A-models**, **B-sdks**, **C-recipes**, and **D-glossary** sections are seeded from the manuscript's dated `::: aside` callouts and deepen over time; that's the point of splitting them from the body, so they update on their own cadence as models, SDKs, and harnesses move underneath. Every entry carries a `Last reviewed` date so you can tell at a glance how current it is.
 
 ## Access
 
