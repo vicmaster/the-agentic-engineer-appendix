@@ -6,8 +6,8 @@ The two halves live on different cadences. The body changes slowly because princ
 
 ## Get the book
 
-- **Amazon:** [paperback](https://www.amazon.com/dp/1809316561) or [Kindle](https://www.amazon.com/dp/B0HSBGSYX7)
-- **Packt:** [ebook](https://www.packtpub.com/en-us/product/the-agentic-engineer-9781809316554)
+- **Packt:** [ebook](https://www.packtpub.com/en-us/product/the-agentic-engineer-9781811282007)
+- **Amazon:** corrected edition coming soon
 - **Leanpub:** [PDF and EPUB](https://leanpub.com/theagenticengineer), with free updates
 
 ## Structure
